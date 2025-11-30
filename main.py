@@ -117,6 +117,8 @@ def test(parameters):
 @click.option("--parameters", default="parameters.yaml", help="Path to the parameters file")
 def test(parameters):
     from roweeder.experiment.experiment import measure as run_measure
+import utils.transport
+import utils.session
     run_measure(param_path=parameters)
 
     
